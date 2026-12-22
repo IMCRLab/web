@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: contact
 title: Contact
 title_zh: 联系
 nav:

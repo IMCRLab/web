@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: interaction
 title: Interaction
 title_zh: 交互
 ---

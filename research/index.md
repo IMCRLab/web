@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: research
 title: Research
 title_zh: 研究
 nav:

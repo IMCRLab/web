@@ -1,0 +1,71 @@
+/* Light web edition. Use the original lab palette and the system UI font. */
+:root{
+  color-scheme:light;
+  --paper:#f9f9fb;--ink:#2e2e38;--secondary:#5d5e6e;--muted-ink:#686978;
+  --separator:#dedfe6;--accent:#265795;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  accent-color:var(--accent);
+}
+html,body,.showcase{background:var(--paper);color:var(--ink)}
+header.official,header.official[data-dark],.detail header.official{
+  --background:var(--paper);--line:var(--separator);--text:var(--ink);--muted:var(--muted-ink)
+}
+:focus-visible{outline-color:var(--accent)}
+::selection{background:#d6e5fa;color:#20242f}
+.actions a:first-child:hover,.study a:is(:hover,:focus-visible),.watch:is(:hover,:focus-visible){background:#484853;border-color:#484853}
+.actions a:last-child:is(:hover,:focus-visible){background:#e8e8ed;color:var(--ink);border-color:#9898a3}
+.actions a:hover,.watch:hover{transform:translateY(-1px)}
+/* All three scenes share a paper base. The cloud and the final hand use light as ink. */
+.night{background:radial-gradient(ellipse 42% 46% at 74% 53%,#e9ebf2,transparent)}
+.palm{mix-blend-mode:multiply;filter:none}
+.about,.crumb a,.rail a[aria-current],.rail a:hover,.films figcaption,.composer input{color:var(--ink)}
+.about p,.headline p,.research-heading p,.study p,.detail p,.examples{color:var(--secondary)}
+.category,.crumb,.detail small,.rail a,.examples span,.composer input::placeholder,.face span{color:var(--muted-ink)}
+.study a,.watch{color:#fff;background:var(--ink);border-color:var(--ink)}
+.drift{opacity:.37}
+/* Both lobes fade to zero inside their own moving boxes, including at full tilt.
+   Double the horizontal canvas while keeping the same centre and travel. */
+.drift:before,.drift:after{inset:0 -50%;transform-origin:40% 50%}
+.drift:before{background:radial-gradient(ellipse 26% 23% at 37.5% 55%,#5f87bc55,#34588838 48%,transparent 100%)}
+.drift:after{background:radial-gradient(ellipse 20.5% 15% at 44% 58%,#83abed30,#526eaf10 55%,transparent 100%)}
+html:not(.still) .drift:before,html:not(.still) .drift:after{animation-name:paper-wave}
+@keyframes paper-wave{from{transform:translate(-2.5%,0) rotate(14deg)}to{transform:translate(6.5%,-4%) rotate(23deg)}}
+.photo{box-shadow:0 16px 42px -18px #18244252}
+.photo:after{background:transparent}
+.optic-front,.interaction .optic-front{border-color:#7188ac6b;background:linear-gradient(170deg,#d9e8ff40,transparent 58%)}
+.optic-back,.optic-back:after{border-color:#8399b94d}
+.optic-front:before{background:radial-gradient(circle 114px at var(--light-x,50%) var(--light-y,50%),#fff,#81a8db 40%,transparent)}
+.examples button,.experiments,.next-study{border-color:var(--separator)}
+/* Light portrait keeps the existing cursor-controlled soft rim aligned with the hair. */
+.cover{background:var(--paper)}
+.portrait{left:69%;mask-image:linear-gradient(90deg,transparent 10%,#000 34%,#000 75%,transparent 94%)}
+.aura{translate:-16.5% -1%;filter:saturate(.55);mix-blend-mode:screen}
+.cover:after{background:linear-gradient(0deg,var(--paper),transparent 14%)}
+.rail{background:#f9f9fbf5;box-shadow:inset 0 1px var(--separator),inset 0 -1px var(--separator)}
+.rail a:after{background:var(--ink)}
+.article{background:var(--paper)}
+.composer{border-color:#9193a0}
+.examples button:hover,.composer button:hover,.notice:not(:empty){color:var(--accent)}
+.face{background:#fff}
+.frame{background:#eaeaf0;color:white}
+.next-study{--photo-size:min(18vw,345px)}
+.next-study:after{background:linear-gradient(90deg,var(--paper) 45%,transparent 86%),linear-gradient(0deg,var(--paper),transparent 22%,transparent 76%,var(--paper))}
+.next-study:after{z-index:-2}
+.next-study img{top:3%;mask-image:linear-gradient(black 76%,transparent 89%)}
+.examples button{text-wrap:balance}
+@media(max-width:1020px){.next-study{--photo-size:19.2vw}}
+@media(max-width:760px){
+  .portrait{left:-22vw;mask-image:linear-gradient(#000 61%,transparent 94%)}
+  .next-study{--photo-size:34vw}
+}
+@media(max-aspect-ratio:104/100),(max-width:699px){
+  .night{background:radial-gradient(ellipse 51% 31% at 50% 70%,#e9ebf2,transparent)}
+}
+@media(pointer:coarse){
+  .official .hamburger,.official .lang button{position:relative}
+  .official .hamburger:before,.official .lang button:after{content:'';position:absolute;inset:50% 0 auto;height:44px;transform:translateY(-50%)}
+  .official .hamburger:before{width:44px;left:50%;transform:translate(-50%,-50%)}
+  .examples button,.official nav a{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){.next-study:hover img,.actions a:hover,.watch:hover{scale:1;transform:none}}
+@media(prefers-contrast:more){:root{--ink:#111116;--secondary:#30303a;--muted-ink:#41414d;--separator:#91919b}.rail{background:var(--paper)}}

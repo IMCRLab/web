@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: team
 title: Team
 title_zh: 团队
 nav:

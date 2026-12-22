@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: manipulation
 title: Manipulation
 title_zh: 操作
 ---

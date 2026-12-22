@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: index
 ---
 
 {% include section.html size="full" %}

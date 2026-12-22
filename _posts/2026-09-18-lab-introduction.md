@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: lab-introduction
 title: Introducing IMCRL
 title_zh: 智能机电与控制实验室介绍
 image: images/news/2026-09-18-lab-intro-cover.jpg

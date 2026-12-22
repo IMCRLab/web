@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: news
 title: News
 title_zh: 新闻
 nav:

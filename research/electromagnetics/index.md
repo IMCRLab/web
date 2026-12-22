@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: electromagnetics
 title: Electromagnetics
 title_zh: 电磁
 ---

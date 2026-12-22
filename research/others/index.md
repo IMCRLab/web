@@ -1,4 +1,6 @@
 ---
+layout: motion
+motion: others
 title: Others
 title_zh: 其他
 ---

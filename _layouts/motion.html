@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN" data-page="{{ page.motion }}" data-root="{{ '/' | relative_url }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title_zh | default: '智能机电与控制实验室' | escape }} | IMCRL</title>
+  <meta name="description" content="{{ page.description_zh | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/images/logo.svg' | relative_url }}">
+  <script>
+    window.imcrlLight = new URLSearchParams(location.search).get('theme') !== 'dark';
+    if (document.documentElement.dataset.page === 'research') {
+      location.replace(document.documentElement.dataset.root + location.search + '#research');
+    }
+  </script>
+  {% assign folder = '/assets/motion/' | relative_url %}
+  <link rel="stylesheet" href="{{ folder }}base.css">
+  {% if page.motion == 'index' %}
+  <link rel="stylesheet" href="{{ folder }}updates.css">
+  {% else %}
+  <link rel="stylesheet" href="{{ folder }}interaction.css">
+  {% endif %}
+  <link rel="stylesheet" href="{{ folder }}light.css" id="light-style">
+  <script>document.getElementById('light-style').disabled = !window.imcrlLight;</script>
+  <link rel="stylesheet" href="{{ folder }}feedback.css">
+  {% unless page.motion == 'index' or page.motion == 'interaction' %}
+  <link rel="stylesheet" href="{{ folder }}pages.css">
+  {% endunless %}
+  <link rel="stylesheet" href="{{ folder }}footer.css">
+  {% if page.motion == 'interaction' %}
+  <script defer src="{{ folder }}emotion.js"></script>
+  {% endif %}
+  <script defer src="{{ folder }}site.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>{{ content }}</noscript>
+</body>
+</html>
