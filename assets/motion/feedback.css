@@ -1,0 +1,18 @@
+/* Text-first interaction states shared by both editions. */
+.official nav a[aria-current]{color:var(--text);font-weight:600}
+.official nav a[aria-current]:after{display:block;transform:none;height:1.5px;bottom:0;left:5px;right:5px}
+.study a{justify-content:center;text-align:center;min-inline-size:8.6em;padding-inline:1.65em;min-height:44px;transition:background .22s,border-color .22s,box-shadow .22s}
+.study a:is(:hover,:focus-visible),.watch:is(:hover,:focus-visible){box-shadow:0 6px 20px -7px #6077ae80}
+.examples button{transition:background-color .2s,color .2s,border-color .2s}
+.examples button:is(:hover,:focus-visible){background-color:color-mix(in srgb,currentColor 6%,transparent);padding-left:0;border-color:currentColor}
+.next-study h2,.composer button,.crumb a{transition:opacity .25s}
+.next-study:is(:hover,:focus-visible) h2,.composer button:enabled:hover,.crumb a:hover{opacity:.76}
+.next-study:focus-visible{outline-offset:-4px}
+.rail a:hover:after,.rail a:focus-visible:after{transform:scaleX(1)}
+.rail a:focus-visible{outline-offset:-3px}
+@media(max-width:760px){
+ .rail{overflow-x:auto;gap:4vw;scrollbar-width:none;white-space:nowrap}
+ .rail a{flex-shrink:0}
+ .rail a:last-child{font-size:inherit}
+}
+@media(prefers-reduced-motion:reduce){.next-study:is(:hover,:focus-visible) img,.next-study.reveal:is(:hover,:focus-visible) img{scale:1}}
