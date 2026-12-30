@@ -15,6 +15,22 @@
     }
   </script>
   
+  <link rel="preload" as="script" href="/assets/motion/site.js?v=images1">
+  
+  
+  <script>
+    const firstImage = document.createElement('link');
+    firstImage.rel = 'preload';
+    firstImage.as = 'image';
+    firstImage.type = 'image/webp';
+    firstImage.fetchPriority = 'high';
+    const plate = document.documentElement.dataset.page === 'index'
+      ? (window.imcrlLight ? 'robot' : 'palm')
+      : (window.imcrlLight ? 'portrait-light' : 'hero');
+    firstImage.href = '/assets/motion/webp/images-' + plate + '.webp';
+    document.head.append(firstImage);
+  </script>
+  
   <link rel="stylesheet" href="/assets/motion/base.css">
   
   <link rel="stylesheet" href="/assets/motion/interaction.css">
@@ -27,7 +43,7 @@
   
   <script defer src="/assets/motion/emotion.js"></script>
   
-  <script defer src="/assets/motion/site.js"></script>
+  <script defer src="/assets/motion/site.js?v=images1"></script>
 </head>
 <body>
   <div id="root"></div>
