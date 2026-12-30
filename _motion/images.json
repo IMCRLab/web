@@ -1,0 +1,285 @@
+{
+  "assets/motion/images/duo.png": {
+    "file": "images-duo.webp",
+    "width": 1815,
+    "height": 866
+  },
+  "assets/motion/images/gait-lab.png": {
+    "file": "images-gait-lab.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "images-gait-lab-768.webp"
+  },
+  "assets/motion/images/hero.png": {
+    "file": "images-hero.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "images-hero-768.webp"
+  },
+  "assets/motion/images/lab-wordmark.png": {
+    "file": "images-lab-wordmark.webp",
+    "width": 1600,
+    "height": 1000,
+    "small": "images-lab-wordmark-768.webp"
+  },
+  "assets/motion/images/lab.png": {
+    "file": "images-lab.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "images-lab-768.webp"
+  },
+  "assets/motion/images/li-min-portrait.png": {
+    "file": "images-li-min-portrait.webp",
+    "width": 1000,
+    "height": 1000
+  },
+  "assets/motion/images/manipulation-hand-wide.png": {
+    "file": "images-manipulation-hand-wide.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "images-manipulation-hand-wide-768.webp"
+  },
+  "assets/motion/images/palm.png": {
+    "file": "images-palm.webp",
+    "width": 768,
+    "height": 1024
+  },
+  "assets/motion/images/portrait-light.png": {
+    "file": "images-portrait-light.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "images-portrait-light-768.webp"
+  },
+  "assets/motion/images/robot.png": {
+    "file": "images-robot.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "assets/motion/images/sensor.png": {
+    "file": "images-sensor.webp",
+    "width": 541,
+    "height": 1067
+  },
+  "assets/motion/images/wearable.png": {
+    "file": "images-wearable.webp",
+    "width": 1199,
+    "height": 1600,
+    "small": "images-wearable-768.webp"
+  },
+  "images/members/che-yangkai.jpg": {
+    "file": "members-che-yangkai.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/members/chen-xitong.jpg": {
+    "file": "members-chen-xitong.webp",
+    "width": 480,
+    "height": 720
+  },
+  "images/members/chen-yuguang.jpg": {
+    "file": "members-chen-yuguang.webp",
+    "width": 480,
+    "height": 672
+  },
+  "images/members/fan-fuxiang.jpg": {
+    "file": "members-fan-fuxiang.webp",
+    "width": 480,
+    "height": 455
+  },
+  "images/members/guo-longyu.jpg": {
+    "file": "members-guo-longyu.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/members/huang-jingcheng.jpg": {
+    "file": "members-huang-jingcheng.webp",
+    "width": 480,
+    "height": 720
+  },
+  "images/members/lai-jianwei.jpg": {
+    "file": "members-lai-jianwei.webp",
+    "width": 480,
+    "height": 640
+  },
+  "images/members/li-sheng.jpg": {
+    "file": "members-li-sheng.webp",
+    "width": 437,
+    "height": 591
+  },
+  "images/members/li-yaxuan.jpg": {
+    "file": "members-li-yaxuan.webp",
+    "width": 480,
+    "height": 640
+  },
+  "images/members/liang-minshi.jpg": {
+    "file": "members-liang-minshi.webp",
+    "width": 480,
+    "height": 640
+  },
+  "images/members/lin-mingquan.jpg": {
+    "file": "members-lin-mingquan.webp",
+    "width": 178,
+    "height": 270
+  },
+  "images/members/liu-lingbo.jpg": {
+    "file": "members-liu-lingbo.webp",
+    "width": 480,
+    "height": 658
+  },
+  "images/members/liu-yige.jpg": {
+    "file": "members-liu-yige.webp",
+    "width": 480,
+    "height": 640
+  },
+  "images/members/liu-ziqiang.jpg": {
+    "file": "members-liu-ziqiang.webp",
+    "width": 480,
+    "height": 496
+  },
+  "images/members/ni-tianjun.jpg": {
+    "file": "members-ni-tianjun.webp",
+    "width": 480,
+    "height": 395
+  },
+  "images/members/pan-yifeng.jpg": {
+    "file": "members-pan-yifeng.webp",
+    "width": 480,
+    "height": 420
+  },
+  "images/members/peng-cong.jpg": {
+    "file": "members-peng-cong.webp",
+    "width": 290,
+    "height": 365
+  },
+  "images/members/peng-he.jpg": {
+    "file": "members-peng-he.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/members/shang-wenbo.jpg": {
+    "file": "members-shang-wenbo.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/members/sun-hao.jpg": {
+    "file": "members-sun-hao.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/members/xie-zinan.jpg": {
+    "file": "members-xie-zinan.webp",
+    "width": 480,
+    "height": 640
+  },
+  "images/members/xu-tao.jpg": {
+    "file": "members-xu-tao.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/members/zhang-xinrong.jpg": {
+    "file": "members-zhang-xinrong.webp",
+    "width": 480,
+    "height": 360
+  },
+  "images/members/zhao-ziqian.jpg": {
+    "file": "members-zhao-ziqian.webp",
+    "width": 480,
+    "height": 480
+  },
+  "images/news/2026-09-25-dexvitac-learning.png": {
+    "file": "news-2026-09-25-dexvitac-learning.webp",
+    "width": 1080,
+    "height": 427
+  },
+  "images/news/2026-09-25-dexvitac-results.png": {
+    "file": "news-2026-09-25-dexvitac-results.webp",
+    "width": 1080,
+    "height": 491
+  },
+  "images/news/2026-09-25-dexvitac-sync.png": {
+    "file": "news-2026-09-25-dexvitac-sync.webp",
+    "width": 1042,
+    "height": 551
+  },
+  "images/news/2026-09-25-dexvitac-system.png": {
+    "file": "news-2026-09-25-dexvitac-system.webp",
+    "width": 1080,
+    "height": 388
+  },
+  "images/research/electromagnetics-cover.png": {
+    "file": "research-electromagnetics-cover.webp",
+    "width": 541,
+    "height": 1067
+  },
+  "images/research/electromagnetics-ndt.jpg": {
+    "file": "research-electromagnetics-ndt.webp",
+    "width": 1600,
+    "height": 1558,
+    "small": "research-electromagnetics-ndt-768.webp"
+  },
+  "images/research/electromagnetics-weld.jpg": {
+    "file": "research-electromagnetics-weld.webp",
+    "width": 1600,
+    "height": 913,
+    "small": "research-electromagnetics-weld-768.webp"
+  },
+  "images/research/electromagnetics.jpg": {
+    "file": "research-electromagnetics.webp",
+    "width": 1600,
+    "height": 1199,
+    "small": "research-electromagnetics-768.webp"
+  },
+  "images/research/interaction-head.jpg": {
+    "file": "research-interaction-head.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "research-interaction-head-768.webp"
+  },
+  "images/research/manipulation-cover.png": {
+    "file": "research-manipulation-cover.webp",
+    "width": 899,
+    "height": 1414
+  },
+  "images/research/manipulation-platform.jpg": {
+    "file": "research-manipulation-platform.webp",
+    "width": 1600,
+    "height": 1199,
+    "small": "research-manipulation-platform-768.webp"
+  },
+  "images/research/manipulation-robot.jpg": {
+    "file": "research-manipulation-robot.webp",
+    "width": 1600,
+    "height": 900,
+    "small": "research-manipulation-robot-768.webp"
+  },
+  "images/research/manipulation.jpg": {
+    "file": "research-manipulation.webp",
+    "width": 1600,
+    "height": 943,
+    "small": "research-manipulation-768.webp"
+  },
+  "images/research/others-cover.png": {
+    "file": "research-others-cover.webp",
+    "width": 1199,
+    "height": 1600,
+    "small": "research-others-cover-768.webp"
+  },
+  "images/research/others-device.jpg": {
+    "file": "research-others-device.webp",
+    "width": 1199,
+    "height": 1600,
+    "small": "research-others-device-768.webp"
+  },
+  "images/research/others-gait.jpg": {
+    "file": "research-others-gait.webp",
+    "width": 1600,
+    "height": 1484,
+    "small": "research-others-gait-768.webp"
+  },
+  "images/research/others.jpg": {
+    "file": "research-others.webp",
+    "width": 1600,
+    "height": 1284,
+    "small": "research-others-768.webp"
+  }
+}

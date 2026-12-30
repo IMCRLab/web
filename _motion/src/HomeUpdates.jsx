@@ -1,4 +1,5 @@
 import {asset} from './site';
+import Photo from './Photo';
 import {useLayoutEffect,useRef} from 'react';
 import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
@@ -41,7 +42,7 @@ export default function HomeUpdates({en,still}){
      {updates.map((item,i)=><AnimatedContent key={item.slug} {...reveal} stagger={0} delay={i*.07}>
       <a className="news-card" href={pageLink(item.slug,en)}>
        <div className={'news-photo '+item.slug}>
-        <span data-depth={i?5:3}><img src={item.photo} alt=""/></span>
+        <span data-depth={i?5:3}><Photo sizes="(max-width:760px) 92vw, 45vw" src={item.photo} alt=""/></span>
        </div>
        <h3>{item.title[l]}</h3>
        <p>{item.summary[l]}</p>
@@ -52,7 +53,7 @@ export default function HomeUpdates({en,still}){
    </section>
    <section id="team" aria-labelledby="team-name">
     <a className="team-picture" href={pageLink('team',en)} aria-label={en?'Meet our team':'了解团队'} tabIndex={-1}>
-     <span data-depth="10"><img src={teamPhoto} alt={en?'Dual-arm robot in the IMCRL lab':'实验室双臂机器人'}/></span>
+     <span data-depth="10"><Photo sizes="(max-width:760px) 92vw, 50vw" src={teamPhoto} alt={en?'Dual-arm robot in the IMCRL lab':'实验室双臂机器人'}/></span>
     </a>
     <AnimatedContent className="team-text" {...reveal}>
      <h2 id="team-name">{en?'About the team':'团队介绍'}</h2>

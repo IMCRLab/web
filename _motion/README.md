@@ -20,6 +20,7 @@ bundle exec jekyll serve
 - `src/` 存放 React 组件、交互和样式。路由见 `src/site.js`，首页新闻精选见 `src/HomeUpdates.jsx`。
 - `content.cjs` 从 `_members/`、已配置的两篇 `_posts/` 和部分研究方向的 Markdown 读取内容。保留双语 capture 分块和素材路径。新增新闻须同步更新文章映射、路由、列表和需要展示的首页精选。
 - `build.cjs` 复用原站 EmoManifold 的渲染模块。若更新原站引擎，需检查文件名、导出适配与表情演示。
+- 更新照片后，在 `_motion/` 目录执行 `pnpm run images` 和 `pnpm run build`，一并保存原图、`images.json`、`assets/motion/webp/` 和打包脚本。图表使用无损压缩，手部动画素材保持原始像素坐标，点击研究图或新闻图仍加载原图。
 - 修改前端或用于生成页面的数据后，执行 `node _motion/build.cjs`，同时提交源码和 `assets/motion/` 下的生成文件。现有 Pages 工作流只运行 Jekyll。
 - 检查默认语言与英文、页面底部深浅切换、`/research/` 定位、滚动动效、新闻搜索和成员弹窗。预览子路径可用 `bundle exec jekyll serve --baseurl /preview/test` 检查。
 

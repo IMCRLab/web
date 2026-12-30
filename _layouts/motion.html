@@ -14,6 +14,26 @@
     }
   </script>
   {% assign folder = '/assets/motion/' | relative_url %}
+  <link rel="preload" as="script" href="{{ folder }}site.js?v=images1">
+  {% if page.motion == 'index' %}
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="{{ folder }}webp/images-duo.webp">
+  {% endif %}
+  {% if page.motion == 'index' or page.motion == 'interaction' %}
+  <script>
+    const firstImage = document.createElement('link');
+    firstImage.rel = 'preload';
+    firstImage.as = 'image';
+    firstImage.type = 'image/webp';
+    firstImage.fetchPriority = 'high';
+    const plate = document.documentElement.dataset.page === 'index'
+      ? (window.imcrlLight ? 'robot' : 'palm')
+      : (window.imcrlLight ? 'portrait-light' : 'hero');
+    firstImage.href = '{{ folder }}webp/images-' + plate + '.webp';
+    document.head.append(firstImage);
+  </script>
+  {% elsif page.motion == 'team' %}
+  <link rel="preload" as="image" type="image/webp" href="{{ folder }}webp/images-li-min-portrait.webp">
+  {% endif %}
   <link rel="stylesheet" href="{{ folder }}base.css">
   {% if page.motion == 'index' %}
   <link rel="stylesheet" href="{{ folder }}updates.css">
@@ -30,7 +50,7 @@
   {% if page.motion == 'interaction' %}
   <script defer src="{{ folder }}emotion.js"></script>
   {% endif %}
-  <script defer src="{{ folder }}site.js"></script>
+  <script defer src="{{ folder }}site.js?v=images1"></script>
 </head>
 <body>
   <div id="root"></div>

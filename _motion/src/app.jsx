@@ -1,4 +1,5 @@
 import {asset} from './site';
+import Photo from './Photo';
 import Footer from "./Footer";
 import {useLayoutEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
@@ -73,7 +74,7 @@ function App(){
     <section className="story"><div className="stage" ref={stage}>
       <div className="night" aria-hidden="true"/>
       <div className="art" aria-hidden="true">
-        <img className="plate human" src={duo} alt=""/><img className="source" src={palm} hidden alt=""/>
+        <Photo priority className="plate human" src={duo} alt=""/><Photo priority className="source" src={palm} hidden alt=""/>
         <canvas className="plate machine"/><canvas className="plate palm"/>
         <canvas className="cloud"/><canvas className="wires"/>
       </div>

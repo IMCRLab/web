@@ -1,4 +1,5 @@
 import {asset} from './site';
+import Photo from './Photo';
 import {useLayoutEffect,useRef} from 'react';
 import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
@@ -82,8 +83,8 @@ function Direction({i,en,still}){
       <div className="panel">
         <div className="optic-back" aria-hidden="true"/>
         <div className="photo">
-          {pic[5]&&<img className="lab" src={pic[5]} alt=""/>}
-          <img className="subject" alt={pic[en?4:3]} src={pic[0]}/>
+          {pic[5]&&<Photo className="lab" sizes="(max-width:900px) 92vw, 50vw" src={pic[5]} alt=""/>}
+          <Photo className="subject" sizes="(max-width:900px) 92vw, 50vw" alt={pic[en?4:3]} src={pic[0]}/>
         </div>
         <div className="optic-front" aria-hidden="true">
           <span className="rim-surface"/>

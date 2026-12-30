@@ -118,7 +118,18 @@ export function createField(stage,model){
     frame=ctx.createImageData(W,H);bytes=new Uint32Array(frame.data.buffer);dirty=true;
   }
   resize();
-  Promise.all([human.decode(),source.decode()]).then(()=>{
+  // Show both hands from the first plate while the second pose loads.
+  const decoded=img=>img.decode().catch(()=>new Promise((resolve,reject)=>{
+    requestAnimationFrame(()=>img.decode().then(resolve,reject));
+  }));
+  const first=decoded(human).then(()=>{
+    if(dead)return;
+    robot.width=human.naturalWidth;
+    robot.height=human.naturalHeight;
+    robot.getContext('2d').drawImage(human,0,0);
+    dirty=true;
+  });
+  Promise.all([first,decoded(source)]).then(()=>{
     if(dead)return;
     const target=__LIGHT__?printSurface(source):source;
     rig=createRig(stage,human,target);

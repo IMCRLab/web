@@ -1,3 +1,4 @@
+import Photo from './Photo';
 import {useState,useLayoutEffect,useRef} from 'react';
 import {pageLink} from './common';
 import Banner from './Banner';
@@ -5,7 +6,7 @@ const {id,posts,media}=window.labPage;
 const tags=[['全部动态','All news'],['论文发表','Publications'],['实验室动态','Lab news']];
 const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[*#·—–:：|｜]/g,' ');
 function Cover({post}){
- return <div className={'news-image '+post.slug}><img src={media[post.cover]} alt={post.slug==='lab-introduction'?'IMCRL':''}/></div>;
+ return <div className={'news-image '+post.slug}><Photo dimensions keepRatio={id==='dexvitac'} sizes={id==="news"?"(max-width:760px) 90vw, 36vw":"90vw"} src={media[post.cover]} alt={post.slug==='lab-introduction'?'IMCRL':''}/></div>;
 }
 function Metadata({post,l}){
  return <small><time dateTime={post.date}>{post.date.replaceAll('-','.')}</time>　 /　{tags[post.slug==='dexvitac'?1:2][l]}</small>
@@ -81,7 +82,7 @@ export function Story({en,l,open,base}){
      const fig=post.figures[i-1];
      return <section key={i}>
       <Body text={block}/>
-      {fig&&<figure><button className="enlarge" aria-label={(en?'Enlarge ':'放大查看')+fig.caption[l]} onClick={()=>open({heading:fig.caption[l],src:media[fig.file]})}><img src={media[fig.file]} alt={fig.caption[l]}/></button><figcaption>{fig.caption[l]}</figcaption></figure>}
+      {fig&&<figure><button className="enlarge" aria-label={(en?'Enlarge ':'放大查看')+fig.caption[l]} onClick={()=>open({heading:fig.caption[l],src:media[fig.file]})}><Photo dimensions src={media[fig.file]} alt={fig.caption[l]}/></button><figcaption>{fig.caption[l]}</figcaption></figure>}
      </section>
    })}
    <div className="sources">

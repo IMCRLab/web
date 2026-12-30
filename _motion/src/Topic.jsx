@@ -1,3 +1,4 @@
+import Photo from './Photo';
 import {useLayoutEffect,useState} from 'react';
 import {directions,pageLink} from './common';
 import Banner from './Banner';
@@ -48,14 +49,14 @@ export default function Topic({l,en,base,open}){
  const labels=[[ '研究概览','Overview'],...topic.tabs];
  function fig([file,zh,english]){
    const src=media[file],heading=en?english:zh;
-   return <figure key={file}><button className="enlarge" aria-label={(en?'Enlarge ':'放大查看')+heading} onClick={()=>open({src,heading})}><img src={src} alt={heading}/></button><figcaption>{heading}</figcaption></figure>
+   return <figure key={file}><button className="enlarge" aria-label={(en?'Enlarge ':'放大查看')+heading} onClick={()=>open({src,heading})}><Photo dimensions keepRatio={file===topic.single[0]} sizes="(max-width:800px) 92vw, 60vw" src={src} alt={heading}/></button><figcaption>{heading}</figcaption></figure>
  }
  const gallery=<div className="pair">{topic.gallery.map(fig)}</div>;
  const title=n=><div><small>0{n+1}　 /　{id==='manipulation'&&n===1?(en?'Multimodal data collection':'多模态数据采集'):topic.tabs[n][l]}</small><h2>{topic.headings[n][l]}</h2></div>;
  const magnet=id==='electromagnetics';
  return <>
   <Banner className={'mast '+id}>
-   <div className="instrument"><div className="ring"/><img src={media[id+'-cover.png']} alt=""/></div>
+   <div className="instrument"><div className="ring"/><Photo priority sizes="(max-width:800px) 85vw, 55vw" src={media[id+'-cover.png']} alt=""/></div>
    <div className="lead">
     <div className="crumb"><a href={base+'#research'}>{en?'Research':'研究'}</a>　 /　{directions[i][1+l]}</div>
     <h1>{titles[id][l].split('\n').map(line=><span key={line}>{line}</span>)}</h1><p>{intro}</p>
@@ -78,7 +79,9 @@ export default function Topic({l,en,base,open}){
    </section>
    <a className={'next-study more to-'+next} href={pageLink(next,en)}>
     <div><small>{en?'Next research area':'下一个研究方向'}</small><h2>{titles[next][l].split('\n').map((part,k)=><span key={k}>{k&&en?' ':''}{part}</span>)}</h2></div>
-    <img alt="" src={media[next==='interaction'?next:next+'-cover.png']}/>
+    {/* A right-offset lazy image needs a width before it intersects the viewport. */}
+    <Photo dimensions keepRatio sizes={next==='interaction'?'(max-width:800px) 90vw, 54vw':'(max-width:800px) 75vw, 48vw'}
+      alt="" src={media[next==='interaction'?next:next+'-cover.png']}/>
     {next==='interaction'&&<span className="shoulder-fade" aria-hidden="true"/>}
    </a>
   </div>

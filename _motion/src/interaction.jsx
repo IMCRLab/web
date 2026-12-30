@@ -1,4 +1,5 @@
 import {asset} from './site';
+import Photo from './Photo';
 import Footer from "./Footer";
 import {useLayoutEffect,useState,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
@@ -21,7 +22,7 @@ function Film({src,poster,title}){
   const [started,start]=useState(false);
   return <figure>
     <div className="frame">
-      <video playsInline preload="metadata" ref={film} controls={started} src={src} poster={poster} aria-label={title}
+      <video playsInline preload="none" ref={film} controls={started} src={src} poster={poster} aria-label={title}
         onPlay={e=>{start(true);for(const v of document.querySelectorAll('video'))if(v!==e.target)v.pause()}}/>
       {!started&&<button aria-label={title} onClick={()=>{start(true);film.current.play().catch(()=>film.current.focus())}}><Play/></button>}
     </div>
@@ -87,7 +88,7 @@ function Page(){
     <Header active="research" official headerRef={header} base={base} en={en} setEn={setEn}/>
     <div className="cover">
       <div className="portrait">
-        <img src={portrait} alt={en?'Biomimetic robot illustration':'仿生机器人概念图'}/>
+        <Photo priority src={portrait} alt={en?'Biomimetic robot illustration':'仿生机器人概念图'}/>
         <svg className="aura" viewBox="0 0 1672 941" aria-hidden="true">
           <defs>
             <radialGradient id="hair-light" gradientUnits="userSpaceOnUse" cx="954" cy="170" r="655">
@@ -138,7 +139,7 @@ function Page(){
       </section>
       <a href={pageLink('manipulation',en)} className="next-study reveal">
         <div><small>{en?'Next research area':'下一个研究方向'}</small><h2>{en?'Dexterous Manipulation':'灵巧操作'}</h2></div>
-        <img src={hand} alt=""/>
+        <Photo dimensions keepRatio sizes="(max-width:760px) 65vw, 42vw" src={hand} alt=""/>
       </a>
     </div>
     <Footer en={en} id="interaction"/>

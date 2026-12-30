@@ -1,3 +1,4 @@
+import Photo from './Photo';
 import Footer from "./Footer";
 import {useState,useLayoutEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
@@ -13,7 +14,7 @@ const room=['先进制造大楼东楼 C508','C508, East Wing, Advanced Manufactu
 function Professor({en,l}){
  const biography=window.labPage.biography[l];
  return <section className="prof">
-  <div className="picture"><img src={media['li-min-portrait.png']} alt={en?'Min Li':'李敏'}/></div>
+  <div className="picture"><Photo priority src={media['li-min-portrait.png']} alt={en?'Min Li':'李敏'}/></div>
   <div className="person-copy">
    <div className="person-title"><h2>{en?'Min Li':'李敏'}</h2><span>{en?'李敏':'Min Li'}</span></div>
    <div className="position">{en?'Principal Investigator, IMCRL':'智能机电与控制实验室负责人'}</div>
@@ -45,7 +46,7 @@ function Team({en,l,open}){
      <h2 id={'group-'+d[0]}>{label(d)}</h2>
      <div className="members">{people.map(m=>
       <button key={m.photo} aria-haspopup="dialog" onClick={()=>open({heading:m.name[l],src:media[m.photo],bio:m.bio[l],email:m.email,papers:m.papers,subtitle:roles[m.role][l]+'　/　'+label(d)})}>
-       <img alt="" src={media[m.photo]}/><b>{m.name[l]}</b><small>{roles[m.role][l]}</small>
+       <Photo alt="" src={media[m.photo]}/><b>{m.name[l]}</b><small>{roles[m.role][l]}</small>
       </button>)}</div>
     </section>)}
   </div>
@@ -74,7 +75,7 @@ function Preview({item,en,dismiss}){
    {item.bio?<div className="profile-content">
     {closeButton}
     <div className="member-top">
-      <img alt="" src={item.src}/>
+      <Photo priority alt="" src={item.src}/>
       <div><h2>{item.heading}</h2><small>{item.subtitle}</small>
        <div className="member-mail">{item.email?<a href={'mailto:'+item.email} title={item.email}><MailIcon/>Email</a>:<span><MailIcon/>Email</span>}</div>
       </div>
